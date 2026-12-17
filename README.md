@@ -157,11 +157,13 @@ Nothing downstream re-aligns the PLY, so a misalignment here propagates.
 ## Citation
 
 ```bibtex
-@article{rho2026monophysics,
+@inproceedings{
+  rho2026monophysics,
   title={MonoPhysics: Estimating Geometry, Appearance, and Physical Parameters from Monocular Videos},
-  author={Rho, Daniel and Choi, Jun Myeong and Thornton, Matthew and Dey, Biswadip and Sengupta, Roni},
-  journal={arXiv preprint arXiv:2605.30320},
-  year={2026}
+  author={Daniel Rho and Jun Myeong Choi and Matthew Thornton and Biswadip Dey and Roni Sengupta},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=aqxU8UE5f1}
 }
 ```
 
